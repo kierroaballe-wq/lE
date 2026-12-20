@@ -2663,6 +2663,7 @@
           else { if (isIn) cr = amt; else dr = amt; }
           rows.push({ tx: tx, dr: dr, cr: cr, balance: running, cat: cat, isIn: isIn, side: dr > 0 ? 'Dr' : 'Cr' });
         });
+        rows.reverse();
         return { rows: rows, totalIn: tIn, totalOut: tOut, net: tIn - tOut };
       }
 
