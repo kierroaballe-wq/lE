@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'pesoledger-offline-';
-const CACHE_NAME = `${CACHE_PREFIX}v3`;
+const CACHE_NAME = `${CACHE_PREFIX}v4`;
 const APP_SHELL = new URL('index.html', self.registration.scope).href;
 const OPTIONAL_FILES = [
   new URL('manifest.webmanifest', self.registration.scope).href,
