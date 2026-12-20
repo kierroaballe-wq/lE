@@ -1,0 +1,17 @@
+{
+  "name": "PesoLedger Portfolio & Ledger",
+  "short_name": "PesoLedger",
+  "start_url": "./pesoledger-portfolio-debit-credit-tracker.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff4d7",
+  "theme_color": "#f0783b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
